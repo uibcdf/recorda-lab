@@ -1,5 +1,8 @@
 # Recorda Lab developer guide
 
+[Issue tracking](ISSUE_TRACKING.md) records the internal tracker,
+GitHub issue mappings and recovery status.
+
 Read [CHECKPOINT.md](CHECKPOINT.md) first for the published pair, executed
 evidence, resumption procedure and next issue-backed work.
 
